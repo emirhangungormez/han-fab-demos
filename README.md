@@ -6,6 +6,7 @@ Demo projects for HAN Interactive Entertainment plugins on Fab. Each demo is an 
 |---|---|---|---|
 | Mover Bodycam Shooter Kit | UE 5.9 | [Download](../../releases/tag/mover-bodycam-shooter-kit-ue5.9-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/moverbodycam/) |
 | Mover Bodycam Shooter Kit | UE 5.8 | [Download](../../releases/tag/mover-bodycam-shooter-kit-ue5.8-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/moverbodycam/) |
+| BodycamKit (free) | UE 5.9 | [Download](../../releases/tag/bodycamkit-ue5.9-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/bodycamkit/) |
 | BodycamKit (free) | UE 5.8 | [Download](../../releases/tag/bodycamkit-ue5.8-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/bodycamkit/) |
 | Blood for GASP | UE 5.9 | [Download](../../releases/tag/blood-for-gasp-ue5.9-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/bloodforgasp/) |
 | Blood for GASP | UE 5.8 | [Download](../../releases/tag/blood-for-gasp-ue5.8-v1.0) | [Docs](https://han.emirhangungormez.com.tr/docs/fab/bloodforgasp/) |
