@@ -18,3 +18,12 @@ Demo projects for HAN Interactive Entertainment plugins on Fab. Each demo is an 
 Without the plugin the editor reports a missing plugin and the demo does not open.
 
 The demos are built on the Game Animation Sample from Epic Games.
+
+## License and what is in this repository
+
+- The paid plugins (Mover Bodycam Shooter Kit, Blood for GASP) are **proprietary** and are **not in this repository or its releases**. They are licensed under the Han Studio Plugin License that comes with each plugin; companies with USD 1,000,000 or more in gross annual revenue need the Professional license. They may not be shared, re-uploaded or used to train or feed AI systems.
+- The demo projects are for evaluating and learning with a purchased plugin. Do not repack or re-host them.
+- Content made by Epic Games (Game Animation Sample, UEFN mannequin) stays under Epic's terms.
+- One release per engine version, tagged `<product>-ue<version>-v<n>`. Only 5.8 exists today.
+
+See [NOTICE.md](NOTICE.md).
